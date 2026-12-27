@@ -2,14 +2,15 @@
 
 Maquette de la page d'accueil du site de Guechem Services, plombier-chauffagiste au 38 rue de Berri, 75008 Paris. Préparée par Vigie le 27 décembre 2026.
 
-Ce dépôt stocke le site. Il ne le met pas en ligne.
-
 ## Voir le site
 
-1. Cliquer sur « Code », puis « Download ZIP », et décompresser le dossier.
-2. Ouvrir `index.html` dans un navigateur.
+Quand GitHub Pages est activé sur ce dépôt (Settings > Pages, branche `main`, dossier `/ (root)`), la maquette s'ouvre directement à cette adresse :
 
-Tout est dans le dossier (images, polices) : la page s'affiche sans connexion, sur ordinateur comme sur téléphone.
+https://alexandreachillejimenez-commits.github.io/guechem-services/
+
+La page porte un bandeau « maquette de présentation » et demande aux moteurs de recherche de ne pas la référencer.
+
+Pour la voir sans connexion : cliquer sur « Code », puis « Download ZIP », décompresser le dossier et ouvrir `index.html` dans un navigateur. Tout est dans le dossier (images, polices).
 
 ## Ce que contient le dépôt
 
@@ -48,8 +49,9 @@ Les encadrés jaunes de la page signalent ce qui manque. Pour les masquer, ajout
 - Photos de chantier et logo d'origine (celui de la maquette est redessiné).
 - Pages mentions légales, conditions générales et politique de confidentialité.
 
-## Avant une mise en ligne
+## Avant la mise en ligne officielle
 
-- Retirer dans `index.html` la ligne `<meta name="robots" content="noindex, nofollow">`, qui empêche Google de référencer la page.
+- Retirer dans `index.html` le bandeau « maquette de présentation » (premier paragraphe de la page).
+- Retirer la ligne `<meta name="robots" content="noindex, nofollow">`, qui empêche Google de référencer la page.
 - Brancher le formulaire sur un envoi réel.
 - Faire valider toutes les informations par le client.
